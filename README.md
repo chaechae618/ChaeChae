@@ -85,7 +85,7 @@ _@AI Application Lab (Mar. 2024 – Jun. 2024)_
 
 - ✅ SQLD (SQL Developer) – 2024  
 - ✅ ADsP (Advanced Data Analytics Semi-Professional) – 2023
-- ✅ TOEIC 800 - 2025
+- ✅ TOEIC IH - 2025
 
 ---
 
