@@ -1,5 +1,5 @@
 # 👋 Chaewon Lee입니다!  
-### NLP · LLM · Document AI 중심으로 문제를 푸는 AI 연구자
+### NLP · LLM · Multimodal Learning 중심으로 문제를 푸는 AI 연구자
 
 ---
 
