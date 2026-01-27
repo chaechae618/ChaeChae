@@ -1,5 +1,5 @@
 # 👋 Chaewon Lee입니다!  
-### 🧠 3D Computer Vision × 🤖 AI in Healthcare × 💻 Multimodal AI에 열정을 가진 학부 연구자입니다!
+### NLP · LLM · Document AI 중심으로 문제를 푸는 AI 연구자
 
 ---
 
