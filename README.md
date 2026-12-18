@@ -13,6 +13,7 @@ Industrial Data Engineering, Hongik University (graduating February 2027)
 Agents, vision models, forecasting, optimisation, even a CNN accelerator in Verilog. Every project below has a README that says **why** it was built, what was tried, how it was **evaluated** and what the evaluation found, including where it falls short.
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     P(["🤔 A real problem"]):::input --> B["🛠️ Build the smallest thing that works"]:::ai
     B --> E["🧪 Evaluate on data it has never seen"]:::rule
